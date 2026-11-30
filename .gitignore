@@ -1,0 +1,23 @@
+# dependencias y builds
+node_modules/
+dist/
+target/
+.expo/
+
+# datos locales
+data/
+*.log
+.env
+.env.*
+
+# editor / sistema
+.idea/
+.vscode/
+.github/
+*.iml
+.DS_Store
+
+# no se publican
+docs/
+README.md
+Prueba*.pdf

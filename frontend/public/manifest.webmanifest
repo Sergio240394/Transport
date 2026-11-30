@@ -1,0 +1,9 @@
+{
+  "name": "Simon Fleet Monitor",
+  "short_name": "Simon Fleet",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f2faf5",
+  "theme_color": "#16a34a",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

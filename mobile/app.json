@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "Simon Fleet",
+    "slug": "simon-fleet-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": { "backgroundColor": "#f2faf5" },
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.simonmovilidad.fleet" },
+    "android": {
+      "package": "com.simonmovilidad.fleet",
+      "adaptiveIcon": { "backgroundColor": "#16a34a" },
+      "permissions": ["NOTIFICATIONS"]
+    },
+    "plugins": [
+      ["expo-notifications", { "color": "#16a34a" }]
+    ],
+    "extra": {
+      "apiUrl": null
+    }
+  }
+}
